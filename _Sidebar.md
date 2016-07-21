@@ -12,6 +12,7 @@
 * Filer
   * [[Directories and Files]]
   * [[Distributed Filer]]
+  * [[Filer Commands and Operations]]
 * Use Cases
   * [[Use Cases]]
 * Operations
