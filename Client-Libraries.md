@@ -17,6 +17,8 @@ Name | Author | Language
 [Weedo](https://github.com/ginuerzh/weedo) | Ginuerzh |  Go
 [Django-weed](https://github.com/ProstoKSI/django-weed) | ProstoKSI | Python
 [Seaweedrb](https://github.com/jguest/seaweedrb) | John Guest | Ruby
+[goseaweed](https://github.com/tnextday/goseaweed) | tnextday |  Go
+
 
 ## Projects using SeaweedFS
 
